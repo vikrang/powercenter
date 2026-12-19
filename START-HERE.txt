@@ -1,0 +1,30 @@
+HOME LAN POWERCENTER - LATEST VERSION
+Open LAN | No token page | All drives | Port 8766
+
+START (this PC)
+1. Close old server window
+2. Double-click start-windows.bat  (Linux: ./start-linux.sh)
+3. Browser: http://192.168.1.18:8766  (use IP printed in window)
+
+FEATURES IN THIS VERSION
+- Drives: browse all drives, Upload, Delete, Rename, Create Folder
+- Search files across drives
+- Stream: video / audio / photo player in page
+- Scan LAN Devices: find IPs, open other PowerCenter devices
+- Remote Clients: RustDesk connect (rustdesk://ID), Ping, Wake-on-LAN, Sleep/Restart/Shutdown
+- Pair Mobile / Install: QR code pairing, PWA install, install agent on other devices
+
+MOBILE (PWA, like APK)
+1. PC: click "Pair Mobile / Install" - QR code shows
+2. Phone camera scan QR (same Wi-Fi)
+3. Android Chrome: menu > Install app / Add to Home screen
+   iPhone Safari: Share > Add to Home Screen
+
+INSTALL AGENT ON OTHER DEVICES
+From Pair page download: Windows / Linux / Android (Termux) install script
+Or use in this zip: install-other-device-windows.bat / .sh / install-android-termux.sh
+Enter server IP when asked, it downloads agent.py from this server and starts on 8766.
+
+RUSTDESK
+Install from rustdesk.com/download on each device, open once, note ID.
+PowerCenter > Remote Clients > enter ID > Connect via RustDesk.

@@ -1,0 +1,11 @@
+Use this prompt if continuing development in VS Code / Codex / another AI:
+
+"Continue Home LAN PowerCenter latest version. Single-file Python agent.py, stdlib only
+(qrcode/Pillow optional for QR/icon). Open LAN, NO token/auth page, port 8766, all drives.
+Features already built and tested: drive browse, upload/delete/rename/mkdir, search,
+video/audio/photo streaming player, LAN IP scan, Remote page with RustDesk
+(rustdesk://ID + auto-detect local ID), ping, Wake-on-LAN, power actions,
+QR mobile pairing (/pair), PWA manifest/service-worker/icons, install scripts
+for Windows/Linux/Android-Termux served from /install/* and /download/agent.py.
+Do not re-add token page, Tailscale-only mode, or port 8765.
+Internally test every endpoint before sending a zip. Send one final zip only."
